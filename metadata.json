@@ -1,0 +1,8 @@
+{
+  "name": "Router Guard",
+  "description": "Local-only native Android Kotlin & Jetpack Compose app for managing home Wi-Fi routers, connected devices, MAC blocking, and schedules with zero cloud dependencies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

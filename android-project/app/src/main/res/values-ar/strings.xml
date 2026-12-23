@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حارس الراوتر</string>
+    <string name="login_title">تسجيل الدخول إلى الراوتر</string>
+    <string name="router_ip_label">عنوان الراوتر (Gateway IP)</string>
+    <string name="router_model_label">موديل الراوتر</string>
+    <string name="username_label">اسم المستخدم</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="remember_me">تذكر بيانات الدخول على هذا الهاتف فقط</string>
+    <string name="sign_in">دخول</string>
+    <string name="open_web_mode">فتح وضع المتصفح (Web Mode)</string>
+    <string name="tab_devices">الأجهزة</string>
+    <string name="tab_blocked">المحظورة</string>
+    <string name="tab_schedules">الجدولة</string>
+    <string name="tab_web_mode">المتصفح</string>
+    <string name="this_device">هذا الجهاز</string>
+    <string name="status_online">متصل</string>
+    <string name="status_blocked">محظور</string>
+    <string name="status_offline">غير متصل</string>
+    <string name="confirm_block_title">حظر الإنترنت عن هذا الجهاز؟</string>
+    <string name="confirm_block_message">سيتم قطع الإنترنت عن هذا الجهاز فوراً حتى تقوم بإلغاء الحظر.</string>
+    <string name="block_action">حظر</string>
+    <string name="unblock_action">إلغاء الحظر</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="error_wrong_password">اسم المستخدم أو كلمة المرور غير صحيحة. راجع الملصق الموجود خلف الراوتر.</string>
+    <string name="error_unreachable">تعذر الاتصال بالراوتر. تأكد من اتصالك بشبكة الواي فاي المنزلية وصحة عنوان IP.</string>
+    <string name="error_session_active">توجد جلسة مسؤول أخرى مفتوحة بالفعل على الراوتر. أغلق صفحة الراوتر من الأجهزة الأخرى أو انتظر دقيقتين ثم حاول مجدداً.</string>
+    <string name="error_non_private_ip">مسموح فقط بعناوين الشبكة المحلية الخاصة (192.168.x.x أو 10.x.x.x أو 172.16–31.x.x).</string>
+    <string name="error_whitelist_guard">فلتر الـ MAC في الراوتر مضبوط على وضع القائمة البيضاء (Whitelist). لن يقوم التطبيق بتغييره لتجنب حظر جميع أجهزتك.</string>
+</resources>

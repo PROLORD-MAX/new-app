@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Router Guard</string>
+    <string name="login_title">Connect to your router</string>
+    <string name="router_ip_label">Router Gateway IP</string>
+    <string name="router_model_label">Router Model</string>
+    <string name="username_label">Admin Username</string>
+    <string name="password_label">Admin Password</string>
+    <string name="remember_me">Remember credentials on this device</string>
+    <string name="sign_in">Sign In</string>
+    <string name="open_web_mode">Open Web Mode</string>
+    <string name="tab_devices">Devices</string>
+    <string name="tab_blocked">Blocked</string>
+    <string name="tab_schedules">Schedules</string>
+    <string name="tab_web_mode">Web Mode</string>
+    <string name="this_device">This device</string>
+    <string name="status_online">Online</string>
+    <string name="status_blocked">Blocked</string>
+    <string name="status_offline">Offline</string>
+    <string name="confirm_block_title">Block internet access?</string>
+    <string name="confirm_block_message">This device will immediately lose internet access until you unblock it.</string>
+    <string name="block_action">Block</string>
+    <string name="unblock_action">Unblock</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="error_wrong_password">Incorrect username or password. Check the label on the back of your router.</string>
+    <string name="error_unreachable">Cannot reach the router. Make sure you are connected to your home Wi-Fi and the gateway IP is correct.</string>
+    <string name="error_session_active">Another admin session is already open on the router. Close other router pages or wait 2 minutes and try again.</string>
+    <string name="error_non_private_ip">Only private local network IPs (192.168.x.x, 10.x.x.x, 172.16–31.x.x) are allowed.</string>
+    <string name="error_whitelist_guard">Your router MAC filter is set to Whitelist mode. Router Guard will not modify rules to avoid locking you out.</string>
+</resources>

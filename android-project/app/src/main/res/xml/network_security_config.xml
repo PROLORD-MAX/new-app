@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Router Guard Network Security Configuration
+  Cleartext HTTP is DISABLED globally and ONLY permitted for private RFC 1918
+  local router gateway IP addresses. In addition, RouterHttpClientFactory enforces
+  strict RFC 1918 private-IPv4 validation in Kotlin code (192.168.x.x, 10.x.x.x,
+  172.16.0.0 - 172.31.255.255) so no request can ever leave your local Wi-Fi.
+
+  Note: Android's <domain> element matches exact hostnames/IPs (not CIDR wildcards).
+  Add your custom gateway IP below if your home router uses an unusual private IP.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Common 192.168.x.x home router gateways -->
+        <domain includeSubdomains="false">192.168.1.1</domain>
+        <domain includeSubdomains="false">192.168.0.1</domain>
+        <domain includeSubdomains="false">192.168.100.1</domain>
+        <domain includeSubdomains="false">192.168.1.254</domain>
+        <domain includeSubdomains="false">192.168.0.254</domain>
+        <domain includeSubdomains="false">192.168.2.1</domain>
+        <domain includeSubdomains="false">192.168.8.1</domain>
+        <domain includeSubdomains="false">192.168.10.1</domain>
+        <domain includeSubdomains="false">192.168.31.1</domain>
+        <domain includeSubdomains="false">192.168.50.1</domain>
+
+        <!-- Common 10.x.x.x private gateways -->
+        <domain includeSubdomains="false">10.0.0.1</domain>
+        <domain includeSubdomains="false">10.0.0.2</domain>
+        <domain includeSubdomains="false">10.0.0.138</domain>
+        <domain includeSubdomains="false">10.0.1.1</domain>
+        <domain includeSubdomains="false">10.1.1.1</domain>
+
+        <!-- Common 172.16-31.x.x private gateways -->
+        <domain includeSubdomains="false">172.16.0.1</domain>
+        <domain includeSubdomains="false">172.16.1.1</domain>
+        <domain includeSubdomains="false">172.20.10.1</domain>
+        <domain includeSubdomains="false">172.31.0.1</domain>
+
+        <!-- Local-only router hostnames -->
+        <domain includeSubdomains="false">router.local</domain>
+        <domain includeSubdomains="false">tplinkwifi.net</domain>
+    </domain-config>
+</network-security-config>
